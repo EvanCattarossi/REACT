@@ -6,10 +6,10 @@ import App from "./App.tsx";
 const rootElement = document.getElementById("root")!;
 
 if (rootElement == null) {
-	throw new Error("Your HTML Document must contrain a <div id='root'></div>");
+  throw new Error("Your HTML Document must contrain a <div id='root'></div>");
 }
 createRoot(document.getElementById("root")!).render(
-	<StrictMode>
-		<App />
-	</StrictMode>,
+  <StrictMode>
+    <App />
+  </StrictMode>,
 );
